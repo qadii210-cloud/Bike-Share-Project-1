@@ -1,27 +1,28 @@
 >**Note**: Please **fork** this Udacity repository so you have a **remote** repository in **your** GitHub account. Then you can clone the remote repository to your local machine. Later, as a part of the project, you will push your changes to the remote repository in your GitHub account.
 
 
-# Project Title
+# bikeshare project 
+This project uses Python to explore data related to bike share systems for three major US cities: Chicago, New York City, and Washington. The script imports the data, computes descriptive statistics, and prompts the user to display some of that data interactively. Users can filter results by city, month, and day of the week.
 
-Describe what your project is about and what it does
+## Statistics computed:
 
-## Information about how to use your project
+Files Included
 
-This could include:
-
-- Step-by-step instructions for installing or setting up your project.
-- Any software dependencies that need to be installed.
-- Instructions and examples for how to use your project, including any helpful code snippets.
-- Common issues and troubleshooting tips
-
+- Sbikeshare.py
+-README.md
+- .gitignore
 ## Contribution guidelines
 
-If you welcome contributions, provide guidelines on how others can contribute to your project.
-
+**How to run:**
+```bash
+pip install pandas numpy
+python bikeshare.py
+```
+Place the three city CSV files in the same directory as `bikeshare.py` before running.
 ## Credits
 
-It's important to give proper credit. Add links to any repo that inspired you or blogposts you consulted.
+This project is based on the starter code provided by Udacity's Programming for Data Science with Python Nanodegree, using the pdsnd_github template repository.
 
 ## Date created
 
-Include the date you created this project and README file.
+June 15, 2026
